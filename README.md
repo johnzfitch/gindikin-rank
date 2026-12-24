@@ -12,6 +12,25 @@ Frozen archive accompanying the paper
 **DOI:** [10.5281/zenodo.21713316](https://doi.org/10.5281/zenodo.21713316) (all versions; resolves to the latest). Version DOIs: [10.5281/zenodo.23005143](https://doi.org/10.5281/zenodo.23005143) is `v1.1.2`, [10.5281/zenodo.22987448](https://doi.org/10.5281/zenodo.22987448) is `v1.1.1`, [10.5281/zenodo.22975670](https://doi.org/10.5281/zenodo.22975670) is `v1.1.0`, and [10.5281/zenodo.21713317](https://doi.org/10.5281/zenodo.21713317) is `v1.0.0`.
 **Release:** [`v1.1.2`](https://github.com/johnzfitch/gindikin-rank/releases/tag/v1.1.2) (commit [`8f2e865`](https://github.com/johnzfitch/gindikin-rank/commit/8f2e865557ab9c94d139443b21f41c1e188ba95a)), the corrected September 2026 revision of the paper; its code and data are those of [`v1.1.0`](https://github.com/johnzfitch/gindikin-rank/releases/tag/v1.1.0) (commit [`4602947`](https://github.com/johnzfitch/gindikin-rank/commit/4602947d239e4cc2d9a0b6bd51679faf063225a5)). The July 2026 archive is [`v1.0.0`](https://github.com/johnzfitch/gindikin-rank/releases/tag/v1.0.0) (commit [`05f8878`](https://github.com/johnzfitch/gindikin-rank/commit/05f88789e6db22d5ba6413880f3c3ef4256078e6)).
 
+## Changes on `main` after v1.1.2 (December 2026)
+
+These changes are on the `main` branch only. They have no tag, no release and no DOI, and
+nothing in them is in the v1.1.2 archive. The paper is now 66 pages.
+
+* **New results in the paper.** Section 10.5 (Theorems 10.11 and 10.12, Corollaries 10.13 and
+  10.14) shows that rectangular partitions decide every positivity locus and gives the
+  all-degree locus and the least stabilizing cutoff at every real rank and step. Section 12.3
+  (Theorems 12.2 and 12.3, Corollary 12.4) realizes the pairing in a space of entire functions
+  and in an L2 space on the Thoma cone.
+* **Numbering.** Every existing theorem, equation, section, table and figure label keeps its
+  number, except that the unlabeled subsection "Open Problems" is now 12.4. Six references are
+  added, so reference numbers from [5] on shift.
+* **Corrected statements.** Proposition 8.7 states its quotient basis under the hypotheses that
+  support it, and now includes integer rank. Proposition 7.7 states the direction of its limit.
+* **New scripts** in `checks-2026-12/`, written December 2026. They need Python 3 only. Each
+  runs in under a minute: `check_loci.py`, `check_criterion.py`, `check_exact.py` and
+  `check_bound.py` for Section 10.5, `check_carrier.py` and `check_kernel.py` for Section 12.3.
+
 ## What changed in v1.1.2
 
 * **Lemma 7.6 corrected.** As stated it bounded $\partial_z\rho_M(0,a)$ by $O(|a|^{-M-1})$,

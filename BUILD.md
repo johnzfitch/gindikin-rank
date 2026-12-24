@@ -1133,3 +1133,12 @@ Rebuilt: 60 pages, 0 overfull boxes, `tools/pagecheck.py` reports no faults, and
   "null space"), including the Figure 2 legend; `figs/make_figures.py` changed in that one
   label and Figure 2 was regenerated.
 - A paragraph break before "The first structural fact" in Section 9.
+
+## December 2026 revision (on `main`, not released)
+
+Rebuilt with Etch & Sketch: 66 pages, 0 overfull boxes, no undefined reference, no missing
+glyph. All labels of v1.1.2 keep their numbers. The bibliography gains Borodin-Olshanski 2000,
+Desrosiers-Hallnas, Kerov, Kerov-Okounkov-Olshanski, Korotkikh and Rosler. The
+supplementary-material note says that the scripts for Sections 10.5 and 12.3 are not in v1.1.0.
+Before a release: set the version in `CITATION.cff` and `.zenodo.json`, update that note, and
+regenerate `MANIFEST.md`.
