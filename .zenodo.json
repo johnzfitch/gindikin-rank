@@ -1,6 +1,6 @@
 {
   "title": "Verification code and data for: The Barnes-Gindikin Symbol at Fractional Rank",
-  "description": "<p>Exact-arithmetic verification scripts, figure sources, environment lockfile, and complete finite-cutoff data supporting the paper <em>The Barnes-Gindikin Symbol at Fractional Rank: Continuation Without a Determinant Carrier, Positivity Without a Cone</em>.</p><p>The entry point is <code>verify_positivity.py</code>, which recomputes every displayed positivity locus, erosion degree, and tabulated finite-cutoff example of Sections 8-11 in exact rational arithmetic, by algebraic cell decomposition of the real line checked against exhaustive enumeration of all partitions up to the relevant degree.</p>",
+  "description": "<p>Exact-arithmetic verification scripts, Lean proofs, figure sources, environment lockfile, and complete finite-cutoff data supporting the paper <em>The Barnes-Gindikin Symbol at Fractional Rank: Continuation Without a Determinant Carrier, Positivity Without a Cone</em>.</p><p>The entry point is <code>verify_positivity.py</code>, which recomputes every displayed positivity locus, erosion degree, and tabulated finite-cutoff example of Sections 8-11 in exact rational arithmetic, by algebraic cell decomposition of the real line checked against exhaustive enumeration of all partitions up to the relevant degree.</p><p>The folder <code>lean/</code> has machine-checked proofs, in Lean 4 with Mathlib, of all numbered results of the paper except one direction of Theorem 12.3, which is proved under one hypothesis.</p>",
   "creators": [
     {
       "name": "Fitch, John Zachary",
@@ -19,7 +19,9 @@
     "Jack polynomial",
     "Jack z-measure",
     "symmetric cone",
-    "reproducible research"
+    "reproducible research",
+    "Lean 4",
+    "formal proof"
   ],
   "access_right": "open"
 }

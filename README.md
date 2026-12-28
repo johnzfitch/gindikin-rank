@@ -10,26 +10,41 @@ Frozen archive accompanying the paper
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21713316.svg)](https://doi.org/10.5281/zenodo.21713316)
 
 **DOI:** [10.5281/zenodo.21713316](https://doi.org/10.5281/zenodo.21713316) (all versions; resolves to the latest). Version DOIs: [10.5281/zenodo.23005143](https://doi.org/10.5281/zenodo.23005143) is `v1.1.2`, [10.5281/zenodo.22987448](https://doi.org/10.5281/zenodo.22987448) is `v1.1.1`, [10.5281/zenodo.22975670](https://doi.org/10.5281/zenodo.22975670) is `v1.1.0`, and [10.5281/zenodo.21713317](https://doi.org/10.5281/zenodo.21713317) is `v1.0.0`.
-**Release:** [`v1.1.2`](https://github.com/johnzfitch/gindikin-rank/releases/tag/v1.1.2) (commit [`8f2e865`](https://github.com/johnzfitch/gindikin-rank/commit/8f2e865557ab9c94d139443b21f41c1e188ba95a)), the corrected September 2026 revision of the paper; its code and data are those of [`v1.1.0`](https://github.com/johnzfitch/gindikin-rank/releases/tag/v1.1.0) (commit [`4602947`](https://github.com/johnzfitch/gindikin-rank/commit/4602947d239e4cc2d9a0b6bd51679faf063225a5)). The July 2026 archive is [`v1.0.0`](https://github.com/johnzfitch/gindikin-rank/releases/tag/v1.0.0) (commit [`05f8878`](https://github.com/johnzfitch/gindikin-rank/commit/05f88789e6db22d5ba6413880f3c3ef4256078e6)).
+**Release:** [`v1.2.0`](https://github.com/johnzfitch/gindikin-rank/releases/tag/v1.2.0), the December 2026 revision of the paper, with the Lean proofs. The scripts of Sections 8 to 11 and their data are those of [`v1.1.0`](https://github.com/johnzfitch/gindikin-rank/releases/tag/v1.1.0) (commit [`4602947`](https://github.com/johnzfitch/gindikin-rank/commit/4602947d239e4cc2d9a0b6bd51679faf063225a5)). The July 2026 archive is [`v1.0.0`](https://github.com/johnzfitch/gindikin-rank/releases/tag/v1.0.0) (commit [`05f8878`](https://github.com/johnzfitch/gindikin-rank/commit/05f88789e6db22d5ba6413880f3c3ef4256078e6)).
 
-## Changes on `main` after v1.1.2 (December 2026)
+## What changed in v1.2.0
 
-These changes are on the `main` branch only. They have no tag, no release and no DOI, and
-nothing in them is in the v1.1.2 archive. The paper is now 66 pages.
+The December 2026 revision. The paper has 71 pages.
 
-* **New results in the paper.** Section 10.5 (Theorems 10.11 and 10.12, Corollaries 10.13 and
-  10.14) shows that rectangular partitions decide every positivity locus and gives the
-  all-degree locus and the least stabilizing cutoff at every real rank and step. Section 12.3
-  (Theorems 12.2 and 12.3, Corollary 12.4) realizes the pairing in a space of entire functions
-  and in an L2 space on the Thoma cone.
-* **Numbering.** Every existing theorem, equation, section, table and figure label keeps its
-  number, except that the unlabeled subsection "Open Problems" is now 12.4. Six references are
-  added, so reference numbers from [5] on shift.
-* **Corrected statements.** Proposition 8.7 states its quotient basis under the hypotheses that
-  support it, and now includes integer rank. Proposition 7.7 states the direction of its limit.
-* **New scripts** in `checks-2026-12/`, written December 2026. They need Python 3 only. Each
-  runs in under a minute: `check_loci.py`, `check_criterion.py`, `check_exact.py` and
-  `check_bound.py` for Section 10.5, `check_carrier.py` and `check_kernel.py` for Section 12.3.
+* **New results.** Section 10.5 (Theorems 10.11 and 10.12, Corollaries 10.13 and 10.14) shows that
+  rectangular partitions decide every positivity locus and gives the all-degree locus and the
+  least stabilizing cutoff at every real rank and step. Section 12.3 (Theorems 12.2 and 12.3,
+  Corollary 12.4) realizes the pairing in a space of entire functions and in an L2 space on the
+  Thoma cone.
+* **Section 12.4.** The first question is answered in part, with proofs: for `n = 1` the norm comes
+  from a positive measure if and only if `r <= 1` or `s <= D`, and for every `n` there is none when
+  `rD` and `s` are large. The second question is narrowed: at the retained points `s = jD` the
+  measure is a known Laguerre law.
+* **Lean.** The folder [`lean/`](lean/README.md) has machine-checked proofs, in Lean 4 with Mathlib,
+  of all numbered results except one direction of Theorem 12.3. Proved is that `s` in the locus
+  gives exactly one measure. The converse is proved under one hypothesis. The Laguerre law at
+  `s = jD` is proved too.
+* **Corrected statements.** Proposition 7.7, equation (46), excludes the values of `s` at which the
+  symbol is zero for all `T`, where the left side is not defined, and states the direction of its
+  limit. Proposition 8.7 states its quotient basis under the hypotheses that support it, and now
+  includes integer rank. Section 8.2 says what the factor between the pivots and the weights of the
+  Jack z-measures is, and for which parameters the principal series exists.
+* **Credit.** At `d = 2` the all-degree locus is the list of admissible z-measure parameters of
+  Borodin and Olshanski, and the equivalence in Theorem 12.3 is recorded by Olshanski for every Jack
+  parameter. The paper says so, and names Ostrovsky's continuation of the Selberg integral as the
+  nearest published relative.
+* **Numbering.** Every theorem, equation, section, table and figure label of v1.1.2 keeps its number,
+  except that the unlabeled subsection "Open Problems" is now 12.4. Twelve references are added, so
+  the reference numbers change.
+* **New scripts** in `checks-2026-12/`. They need Python 3 only, and each runs in about a minute or
+  less: `check_loci.py`, `check_criterion.py`, `check_exact.py` and `check_bound.py` for Section 10.5,
+  `check_carrier.py` and `check_kernel.py` for Section 12.3.
+* **The text** is rewritten to be easier to read, and the paper has a statement on the use of AI.
 
 ## What changed in v1.1.2
 
@@ -111,12 +126,15 @@ Each locus is obtained by algebraic cell decomposition of the real line and
 then checked against exhaustive enumeration of all partitions up to the
 relevant degree. Nothing is sampled.
 
-**Not verified here:** the analytic results — the Barnes regularization of
+**Not verified by these scripts:** the analytic results — the Barnes regularization of
 Section 2, the functional equations of Section 4, the growth and normalization
 results of Section 7 — are proofs about meromorphic functions on `C^2` and are
 not exercised by these scripts. Neither are the identifications with the
 literature. The scripts check the stated computational instances; that is a
 narrower claim than correctness of the paper.
+
+The Lean proofs in [`lean/`](lean/README.md) cover the analytic results too. What they leave out, and
+where a formal statement differs from the paper, is listed in the `README.md` of each library.
 
 ## Layout
 
@@ -132,6 +150,8 @@ narrower claim than correctness of the paper.
 | `recompute_table.py` | standalone regeneration of Table 1 |
 | `figs/` | figure sources; `make_figures.py` regenerates all five |
 | `bfun/` | Bernstein–Sato inputs for the sextonionic cubic |
+| `checks-2026-12/` | checks of Sections 10.5 and 12.3 |
+| `lean/` | Lean 4 proofs: the libraries `GindikinRank` and `JackFunctions` |
 | `BUILD.md` | toolchain, revision history, and what each round changed |
 | `MANIFEST.md` | SHA-256 of every file |
 | `requirements.txt` | pinned environment |

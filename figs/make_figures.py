@@ -124,7 +124,7 @@ def figure_one(path):
                 fontsize=TICK, color=INK)
 
     # the cut
-    ax.plot([cut, cut], [-1.00, 1.04], color=WINE, lw=0.8,
+    ax.plot([cut, cut], [-0.77, 1.04], color=WINE, lw=0.8,
             ls=(0, (2.4, 2.0)), zorder=2)
     ax.text(cut, 1.11, "cut", ha="center", va="bottom",
             fontsize=TICK, color=WINE, style="italic")

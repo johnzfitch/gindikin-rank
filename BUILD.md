@@ -1134,11 +1134,12 @@ Rebuilt: 60 pages, 0 overfull boxes, `tools/pagecheck.py` reports no faults, and
   label and Figure 2 was regenerated.
 - A paragraph break before "The first structural fact" in Section 9.
 
-## December 2026 revision (on `main`, not released)
+## December 2026 revision (release v1.2.0)
 
-Rebuilt with Etch & Sketch: 66 pages, 0 overfull boxes, no undefined reference, no missing
-glyph. All labels of v1.1.2 keep their numbers. The bibliography gains Borodin-Olshanski 2000,
-Desrosiers-Hallnas, Kerov, Kerov-Okounkov-Olshanski, Korotkikh and Rosler. The
-supplementary-material note says that the scripts for Sections 10.5 and 12.3 are not in v1.1.0.
-Before a release: set the version in `CITATION.cff` and `.zenodo.json`, update that note, and
-regenerate `MANIFEST.md`.
+Rebuilt with Etch & Sketch: 71 pages, 0 overfull boxes, no undefined reference, no missing
+glyph. All labels of v1.1.2 keep their numbers. The bibliography has 30 entries (v1.1.2: 18).
+The supplementary-material note names this release. `README.md` lists what changed.
+
+Checked for the release: `verify_positivity.py` and the six scripts in `checks-2026-12/` pass, and
+the Lean project in `lean/` builds with only the three standard axioms (`lean/Axioms.lean`).
+In `figs/make_figures.py` one guide line of Figure 1 is shorter.
