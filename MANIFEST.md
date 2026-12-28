@@ -14,7 +14,7 @@ the Git commit it was cut from. Regenerate with `python3 tools/manifest.py`.
 | `BUILD.md` | 67062 | `4c38084d46e28fcb...` | Build instructions, revision history, and the full record of what each round changed and verified. |
 | `CITATION.cff` | 1308 | `cbd09a4ff286c18b...` | Citation metadata. |
 | `LICENSE` | 1366 | `46e14ea452a452c5...` | CC BY 4.0 for the paper, MIT for the code. |
-| `README.md` | 10963 | `66740d07568da5e4...` | Orientation, quick start, layout, and what is and is not verified. |
+| `README.md` | 11157 | `fdc629ede27c8e86...` | Orientation, quick start, layout, and what is and is not verified. |
 | `ancillary_census.py` | 4759 | `0ba106eec588dd0d...` | The three quantitative receipts Section 9.5 leaves to the supplement. |
 | `bfun/bfun_sextonion.m2` | 319 | `2e36ee72933c5efe...` | Bernstein-Sato input for the sextonionic cubic (Singular / Macaulay2 / Risa-Asir). |
 | `bfun/bfun_sextonion.rr` | 344 | `02429ee4c2ad484a...` | Bernstein-Sato input for the sextonionic cubic (Singular / Macaulay2 / Risa-Asir). |
@@ -173,7 +173,7 @@ beb5ed8b67c13e0414f4967b6cbe351917ba3290f687295d89d5bca00246e0c7  .gitignore
 4c38084d46e28fcb39011f3fe3cab9e1605d43c79b4bf63b892d341aed6b2802  BUILD.md
 cbd09a4ff286c18be5d8f3bf694f98adc37afbc5d66ace3130fcafca68f1d1c2  CITATION.cff
 46e14ea452a452c54eab0571a7a28a782fc33377838bc397b6d214ee60424293  LICENSE
-66740d07568da5e46e8cc5527611f1119b39dc558801c50e588e040aebb1d59d  README.md
+fdc629ede27c8e86a399441e77c445192cfcb8b02966cda62bb801573374510c  README.md
 0ba106eec588dd0dcf6c591e3243b142fde3037663577b972cd1976906c6b7ae  ancillary_census.py
 2e36ee72933c5efec3e11f71161fcae1c3aa5628de08a93ebd4f5ca1395c04e1  bfun/bfun_sextonion.m2
 02429ee4c2ad484afb9e32c0105999d89cc825891bdd100af2a34468a614430e  bfun/bfun_sextonion.rr
